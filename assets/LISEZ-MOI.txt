@@ -1,0 +1,33 @@
+ASSETS DE XÉNOMORPH PROTOCOL — copies sources permanentes
+===========================================================
+
+Le jeu (xenomorph-protocol.html) est AUTONOME : tous les sprites utilisés
+sont intégrés en base64 dans le fichier. Ce dossier ne sert qu'archive —
+pour retrouver les fichiers originaux haute résolution.
+
+Packs utilisés (tous CC0 / domaine public, vérifiés sur OpenGameArt.org le 09/12/2026) :
+
+1. space-shooter-redux-CC0/   — Kenney, « Space Shooter Redux »
+   Vaisseaux joueurs, 5 familles d'ennemis, power-ups, lasers, météores.
+   Licence : CC0. Crédit Kenney.nl non obligatoire (rappelé dans le jeu par déférence).
+   Source : https://opengameart.org/content/spaceship-battle-system-2d
+
+2. boss-set-CC0/              — « SpaceShip Boss Set »
+   Boss multi-phases : Red Boss (→ CRIMO), Blue Boss (→ SAPHIR),
+   Green Boss (→ SPORE), Yellow Boss, Final Boss.
+   Licence : CC0. « Credit appreciated but not necessary » (crédité quand même dans le jeu).
+   Source : https://opengameart.org/content/spaceship-boss-set
+
+3. explosionFull.png          — « Explosion sprite » (32 frames, 2048×1024)
+   Licence : CC0.
+   Source : https://opengameart.org/content/explosion-sprite
+
+4. space-backgrounds-CC0/     — Screaming Brain Studios, « Seamless Space Backgrounds »
+   Nébuleuses tuiles 512×512 ; « Blue Nebula 1 » utilisée comme fond de jeu.
+   Licence : CC0, crédit non requis (rappelé dans le jeu par déférence).
+   Source : https://opengameart.org/content/seamless-space-backgrounds
+
+5. aliens-ships-CC0/          — ANCIEN pack (Alien Spaceship Sprite Pack, CC0)
+   Plus utilisé par le jeu depuis la refonte du 09/12/2026 — conservé pour archive.
+
+Ancienne version du jeu : xenomorph-protocol-ancien-pack.html.bak (même dossier parent).

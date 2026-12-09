@@ -1,0 +1,29 @@
+# Assets 2D gratuits — aliens-ships-CC0
+
+## Origine
+- **Pack** : « Alien Spaceship Sprite Pack »
+- **Source** : https://opengameart.org/content/alien-spaceship-sprite-pack
+- **Licence** : **CC0 / domaine public** — réutilisable librement dans n'importe
+  quel projet (jeu, vidéo, commercial), **sans attribution obligatoire**.
+
+## Contenu
+- `png/ship (1..16).png` — 16 vaisseaux aliens (16 styles différents), fond transparent
+- `png/Ship.png` — planche complète (3000×4738)
+- `Ship.ai`, `Ship.cdr`, `Ship.eps` — fichiers vectoriels (Illustrator / CorelDRAW / EPS)
+  → modifiables à volonté (couleurs, formes, taille) sans perte de qualité
+
+## Utilisation dans un jeu HTML
+Les sprites sont orientés vers le **haut** (−Y) : pour les faire viser un ennemi,
+tourner de `angle + π/2` avant de dessiner.
+
+## Autres sites de ressources 2D gratuites (licences libres)
+- **kenney.nl** — tout en CC0, référence du genre (tuiles, personnages, UI, effets)
+- **opengameart.org** — filtrer sur « CC0 » ou « Public domain » ; packs cités :
+  - https://opengameart.org/content/200-cc0-spaceship-sprites (211 vaisseaux CC0)
+  - https://opengameart.org/content/complete-spaceship-game-art-pack (CC0)
+  - https://opengameart.org/content/space-ship-construction-kit (CC-BY-SA / GPL 3.0 — pièces, épuisées, flashs)
+- **itch.io/game-assets/free** — des milliers de packs gratuits (vérifier la licence
+  pack par pack ; beaucoup en CC0 ou « free to use »)
+- **craftpix.net/free-sprites** — sprites gratuits de qualité pro (licence propre au site)
+
+Généré par Iris — 2026-12-09

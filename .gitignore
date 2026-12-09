@@ -1,0 +1,3 @@
+# sauvegardes locales et fichiers temporaires
+*.bak
+*.tmp
