@@ -3,6 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a0d0b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>XÉNOMORPH PROTOCOL — par Iris</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
@@ -1400,6 +1406,11 @@ function frame(t){
 }
 resize();
 requestAnimationFrame(frame);
+/* PWA : enregistrement du service worker (https uniquement, ignoré en file://) */
+if('serviceWorker' in navigator&&location.protocol==='https:'){
+  const reg=()=>navigator.serviceWorker.register('sw.js').catch(()=>{});
+  if(document.readyState==='complete')reg(); else window.addEventListener('load',reg);
+}
 </script>
 </body>
 </html>
