@@ -41,4 +41,15 @@ Les fichiers sources originaux sont archivés dans [`assets/`](assets/) (voir `a
 - Sauvegarde locale : `xenomorph-protocol-ancien-pack.html.bak` (version initiale, exclue du dépôt)
 
 ---
+
+## Android (APK)
+
+L'application Android est un conteneur TWA généré via PWABuilder. Le
+fichier de vérification `/.well-known/assetlinks.json` est servi par le
+dépôt utilisateur `tijo95.github.io` (à la racine de l'origine, pas sous
+`/xenomorph-protocol/`). La clé de signature est conservée localement dans
+`android/` — jamais dans git.
+
+---
+
 Développé avec Iris (Hermes Agent) — décembre 2026.
