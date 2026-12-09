@@ -1,3 +1,5 @@
 # sauvegardes locales et fichiers temporaires
 *.bak
 *.tmp
+# dossier android : contient la cle de signature — JAMAIS dans le depot public
+android/
