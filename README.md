@@ -44,6 +44,8 @@ Les fichiers sources originaux sont archivés dans [`assets/`](assets/) (voir `a
 
 ## Android (APK)
 
+**📱 Télécharger : https://github.com/tijo95/xenomorph-protocol/releases/latest/download/xenomorph-protocol.apk**
+
 L'application Android est un conteneur TWA généré via PWABuilder. Le
 fichier de vérification `/.well-known/assetlinks.json` est servi par le
 dépôt utilisateur `tijo95.github.io` (à la racine de l'origine, pas sous

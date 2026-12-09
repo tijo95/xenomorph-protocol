@@ -84,6 +84,7 @@ h1.small{font-size:34px}
       <b>M</b><span>couper le son</span>
     </div>
     <button class="btn" id="btnStart">ENGAGER</button>
+    <div class="best" id="apkRow" style="display:none;margin-top:12px"><a id="apkLink" href="https://github.com/tijo95/xenomorph-protocol/releases/latest/download/xenomorph-protocol.apk" target="_blank" rel="noopener" style="color:#22d67e;text-decoration:none;border:1px solid rgba(34,214,126,.35);padding:9px 16px;border-radius:8px;font-size:13px;letter-spacing:.08em">📱 TÉLÉCHARGER L'APK ANDROID</a></div>
     <div class="best">MEILLEUR SCORE — <b id="menuBest">0</b></div>
     <div class="best" style="opacity:.5;font-size:11px;margin-top:10px">Assets CC0 — Kenney « Space Shooter Redux » · « SpaceShip Boss Set » · « Explosion Generator » · Screaming Brain Studios (fonds) — OpenGameArt.org</div>
   </div>
@@ -1407,6 +1408,8 @@ function frame(t){
 resize();
 requestAnimationFrame(frame);
 /* PWA : enregistrement du service worker (https uniquement, ignoré en file://) */
+/* afficher le lien APK uniquement sur appareils tactiles */
+if(matchMedia('(pointer:coarse)').matches){const ar=document.getElementById('apkRow');if(ar)ar.style.display='block'}
 if('serviceWorker' in navigator&&location.protocol==='https:'){
   const reg=()=>navigator.serviceWorker.register('sw.js').catch(()=>{});
   if(document.readyState==='complete')reg(); else window.addEventListener('load',reg);
